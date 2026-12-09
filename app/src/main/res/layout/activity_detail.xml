@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- واجهة بطاقة تفاصيل المتدخل - activity_detail.xml (المرحلة 4) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:padding="16dp">
+
+    <!-- حاوية عمودية لترتيب عناصر الواجهة -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ترتيب المتدخل في القائمة المعروضة مع هامش علوي لتفادي شريط النظام -->
+        <TextView
+            android:id="@+id/tvRangExpert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:text="@string/detail_rang_defaut"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- أيقونة التخصص -->
+        <ImageView
+            android:id="@+id/ivDetailIcone"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:contentDescription="@string/detail_icone_desc"
+            android:src="@mipmap/ic_launcher"
+            tools:ignore="ImageContrastCheck" />
+
+        <!-- اسم المتدخل -->
+        <TextView
+            android:id="@+id/tvDetailNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="@string/detail_nom_defaut"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- تخصص المتدخل -->
+        <TextView
+            android:id="@+id/tvDetailSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:gravity="center"
+            android:text="@string/detail_specialite_defaut"
+            android:textSize="17sp" />
+
+        <!-- التعريفة بالساعة -->
+        <TextView
+            android:id="@+id/tvDetailTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="@string/detail_tarif_defaut"
+            android:textSize="16sp" />
+
+        <!-- حالة التوفر -->
+        <TextView
+            android:id="@+id/tvDetailDisponibilite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="@string/detail_dispo_defaut"
+            android:textSize="16sp" />
+
+        <!-- رقم الهاتف -->
+        <TextView
+            android:id="@+id/tvDetailTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="@string/detail_tel_defaut"
+            android:textSize="16sp" />
+
+        <!-- البريد الإلكتروني -->
+        <TextView
+            android:id="@+id/tvDetailEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="@string/detail_email_defaut"
+            android:textSize="16sp" />
+
+        <!-- الإحداثيات الجغرافية GPS -->
+        <TextView
+            android:id="@+id/tvDetailCoordonnees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="@string/detail_gps_defaut"
+            android:textSize="15sp" />
+
+        <!-- زر الاتصال -->
+        <!-- زر الاتصال -->
+        <Button
+            android:id="@+id/btnAppeler"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp"
+            android:minWidth="220dp"
+            android:text="@string/btn_appeler_texte" />
+
+        <!-- زر تحديد الموقع -->
+        <Button
+            android:id="@+id/btnLocaliser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp"
+            android:minWidth="220dp"
+            android:text="@string/btn_localiser_texte" />
+
+        <!-- زر طلب عرض سعر -->
+        <Button
+            android:id="@+id/btnDevis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:minWidth="220dp"
+            android:text="@string/btn_devis_texte" />
+
+    </LinearLayout>
+</ScrollView>
