@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">SOS Intervention</string>
+    <!-- نصوص شاشة تفاصيل المتدخل - المرحلة 4 -->
+    <string name="detail_rang_defaut">Intervenant n°1 sur 12</string>
+    <string name="detail_icone_desc">Icône de la spécialité</string>
+    <string name="detail_nom_defaut">Nom de lexpert</string>
+    <string name="detail_specialite_defaut">Spécialité</string>
+    <string name="detail_tarif_defaut">Tarif : 0 DT/h</string>
+    <string name="detail_dispo_defaut">Disponibilité : Inconnue</string>
+    <string name="detail_tel_defaut">Téléphone : -</string>
+    <string name="detail_email_defaut">Email : -</string>
+    <string name="detail_gps_defaut">GPS : 0.0, 0.0</string>
+    <string name="btn_appeler_texte">Appeler</string>
+    <string name="btn_localiser_texte">Localiser</string>
+    <string name="btn_devis_texte">Demander un devis</string>
 </resources>
