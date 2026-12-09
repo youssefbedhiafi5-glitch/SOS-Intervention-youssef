@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/expertRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="#FFFFFF"
+    android:padding="14dp"
+    android:minHeight="90dp">
+
+    <!-- 1. Icone mta3 specialite -->
+
+    <ImageView
+        android:id="@+id/imgExpert"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#EAF2FF"
+        android:padding="10dp"
+        android:src="@drawable/ic_plombier"
+        android:contentDescription="Icône de la spécialité" />
+
+    <!-- 2. Informations mta3 expert -->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ahmed Ben Ali"
+            android:textColor="#263238"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Plombier"
+            android:textColor="#546E7A"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/txtTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="45 DT/h"
+            android:textColor="#1565C0"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- 3. Pastille bech na3rfou disponibilite -->
+
+    <View
+        android:id="@+id/pastilleDisponible"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_marginStart="8dp"
+        android:background="#16A34A" />
+
+</LinearLayout>
