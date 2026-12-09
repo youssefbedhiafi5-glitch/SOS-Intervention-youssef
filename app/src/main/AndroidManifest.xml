@@ -11,28 +11,38 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.SOSIntervention">
-        <!-- تعريف نشاط DetailActivity وإضافة exported="true" لوجود intent-filter -->
+
+        <!-- 1. MainActivity hiya awel interface tet7al -->
         <activity
-            android:name=".DetailActivity"
+            android:name=".MainActivity"
             android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
+
+        <!-- 2. DetailActivity tet7al b Intent explicite -->
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false" />
+
     </application>
 
-    <!-- السماح بالاستعلام عن التطبيقات المتوافقة مع Intents الضمنية في المرحلة 10 -->
+    <!-- 3. Verification mta3 applications compatibles -->
     <queries>
         <intent>
             <action android:name="android.intent.action.DIAL" />
             <data android:scheme="tel" />
         </intent>
+
         <intent>
             <action android:name="android.intent.action.VIEW" />
             <data android:scheme="geo" />
         </intent>
+
         <intent>
             <action android:name="android.intent.action.SENDTO" />
             <data android:scheme="mailto" />
