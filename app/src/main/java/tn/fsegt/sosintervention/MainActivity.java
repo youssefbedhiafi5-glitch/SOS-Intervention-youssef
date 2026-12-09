@@ -1,5 +1,6 @@
 package tn.fsegt.sosintervention;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.CheckBox;
 import android.widget.ListView;
@@ -63,6 +64,60 @@ public class MainActivity extends AppCompatActivity {
 
                     // 6. N7addthou liste bla adapter jdid
                     adapter.notifyDataSetChanged();
+                });
+
+        // 7. Ki utilisateur yenzel 3ala expert
+        listExperts.setOnItemClickListener(
+                (parent, view, position, id) -> {
+
+                    Expert expert = adapter.getItem(position);
+
+                    if (expert == null) {
+                        return;
+                    }
+
+                    // 8. N7ellou fiche detail b Intent explicite
+                    Intent intent = new Intent(
+                            MainActivity.this,
+                            DetailActivity.class);
+
+                    // 9. Nab3thou les informations mta3 expert
+                    intent.putExtra(DetailActivity.EXTRA_NOM,
+                            expert.getNom());
+
+                    intent.putExtra(DetailActivity.EXTRA_SPECIALITE,
+                            expert.getSpecialite());
+
+                    intent.putExtra(DetailActivity.EXTRA_TARIF,
+                            expert.getTarifHoraire());
+
+                    intent.putExtra(DetailActivity.EXTRA_TELEPHONE,
+                            expert.getTelephone());
+
+                    intent.putExtra(DetailActivity.EXTRA_EMAIL,
+                            expert.getEmail());
+
+                    intent.putExtra(DetailActivity.EXTRA_LATITUDE,
+                            expert.getLatitude());
+
+                    intent.putExtra(DetailActivity.EXTRA_LONGITUDE,
+                            expert.getLongitude());
+
+                    intent.putExtra(DetailActivity.EXTRA_DISPONIBLE,
+                            expert.isEstDisponible());
+
+                    intent.putExtra(DetailActivity.EXTRA_ICONE,
+                            expert.getIconeResId());
+
+                    // 10. Nab3thou position w nombre des experts
+                    intent.putExtra(DetailActivity.EXTRA_POSITION,
+                            position);
+
+                    intent.putExtra(DetailActivity.EXTRA_TOTAL,
+                            adapter.getCount());
+
+                    // 11. N7ellou DetailActivity
+                    startActivity(intent);
                 });
     }
 }
